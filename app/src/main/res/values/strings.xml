@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SpendSmart</string>
+    <string name="login">Sign In</string>
+    <string name="register">Create Account</string>
+    <string name="forgot_password">Forgot Password</string>
+    <string name="email">Email Address</string>
+    <string name="password">Password</string>
+    <string name="add_expense">Add Expense</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="expenses">Expenses</string>
+    <string name="ai_assistant">AI Assistant</string>
+    <string name="total_expense">Total Expense</string>
+    <string name="monthly_expense">This Month</string>
+    <string name="category_breakdown">Category Breakdown</string>
+    <string name="monthly_trend">Monthly Trend</string>
+    <string name="delete_expense">Delete Expense</string>
+    <string name="edit_expense">Edit Expense</string>
+    <string name="logout">Logout</string>
+</resources>

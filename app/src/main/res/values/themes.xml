@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ExpenseTracker" parent="Theme.Material3.DayNight.NoActionBar">
+<!--    <style name="Theme.ExpenseTracker" parent="Theme.Material3.Dark.NoActionBar">-->
+        <!-- Primary brand color -->
+        <item name="colorPrimary">#6C63FF</item>
+        <item name="colorPrimaryVariant">#5A52D5</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <!-- Secondary brand color -->
+        <item name="colorSecondary">#FF6584</item>
+        <item name="colorSecondaryVariant">#E55470</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <!-- Background -->
+        <item name="android:colorBackground">#0F0F1A</item>
+        <item name="colorSurface">#1E1E2E</item>
+        <item name="colorOnSurface">#FFFFFF</item>
+        <!-- Status bar -->
+        <item name="android:statusBarColor">#0F0F1A</item>
+        <item name="android:navigationBarColor">#1E1E2E</item>
+        <!-- Window -->
+        <item name="android:windowAnimationStyle">@style/WindowTransitionStyle</item>
+    </style>
+
+
+    <!-- Splash theme -->
+    <style name="Theme.ExpenseTracker.Splash" parent="Theme.ExpenseTracker">
+        <item name="android:statusBarColor">#0F0F1A</item>
+    </style>
+
+    <!-- Window transition animations -->
+    <style name="WindowTransitionStyle">
+        <item name="android:windowEnterAnimation">@anim/slide_in_right</item>
+        <item name="android:windowExitAnimation">@anim/slide_out_left</item>
+    </style>
+</resources>
